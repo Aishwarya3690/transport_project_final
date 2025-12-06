@@ -1,0 +1,8 @@
+pandas
+numpy
+pymongo
+sqlalchemy
+psycopg2-binary
+dagster
+dagit
+streamlit
